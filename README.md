@@ -4,13 +4,13 @@
 
 I am a Cyber Engineering student at Houston Christian University (B.S., expected May 2027; GPA: 3.83/4.00), former AI Engineering Intern at PM Accelerator, and NCAA Division I student-athlete. I build software and investigate security problems across AI-enabled applications, network infrastructure, and embedded and industrial systems.
 
-## Featured project · CADvisor
+## Featured projects
 
-**AI-assisted material selection for 3D parts**
+**CADvisor** · Private repository  
+An AI-assisted engineering prototype for estimating how material choice affects the weight and cost of 3D parts. Development is paused.
 
-I built CADvisor to explore how material choice affects a part’s weight and cost. The Python prototype reads an STL file, calculates volume, surface area and bounding dimensions, then uses Materials Project data and GPT-4o to suggest materials and estimate weight and cost.
-
-[Read the CADvisor case study](https://github.com/QishtaRamsey/QishtaRamsey/blob/main/projects/design/README.md#cadvisor) · Independent prototype · Development paused · Proprietary source
+**Bitcoin Market Monitoring** · Private repository  
+A project in development for tracking Bitcoin markets and testing strategies in simulation.
 
 ## More projects
 
@@ -23,7 +23,6 @@ I built CADvisor to explore how material choice affects a part’s weight and co
 | [EchoSafe](https://github.com/QishtaRamsey/QishtaRamsey/tree/main/projects/design#echosafe) | Raspberry Pi assistive wearable with obstacle and sound awareness feedback | Team prototype; Presentation Excellence Award |
 | [ArcGuard](https://github.com/QishtaRamsey/QishtaRamsey/tree/main/projects/design#arcguard) | LiDAR-based industrial electrical safety awareness concept | Senior design team project; in development |
 | [SafeDrop](https://github.com/QishtaRamsey/QishtaRamsey/tree/main/projects/design#safedrop) | RFID access and delivery sensing for a smart mailbox | Team design documentation |
-| Algorithmic Market Monitoring | API-based market observation and strategy simulation | In development; no verified live returns claimed |
 
 ## Technical toolkit
 
