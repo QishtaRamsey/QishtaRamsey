@@ -1,11 +1,5 @@
 # Engineering design projects
 
-## CADvisor
-
-**Independent Python prototype · Development paused**
-
-I built an STL analysis pipeline to extract volume, surface area and bounding dimensions. I combined geometry with Materials Project data and GPT-4o to suggest candidate materials and estimate weight and cost. The geometry calculations and material recommendations served different purposes. A plausible material suggestion still depends on the part's requirements, and a weight estimate depends on the model scale and density. The implementation remains proprietary.
-
 ## EchoSafe
 
 **Three-person team · Presentation Excellence Award**
