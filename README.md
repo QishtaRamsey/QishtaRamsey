@@ -4,14 +4,21 @@
 
 I am a Cyber Engineering student at Houston Christian University (B.S., expected May 2027; GPA: 3.83/4.00), former AI Engineering Intern at PM Accelerator, and NCAA Division I student-athlete. I build software and investigate security problems across AI-enabled applications, network infrastructure, and embedded and industrial systems.
 
-## Selected projects
+## Featured project · CADvisor
+
+**AI-assisted material selection for 3D parts**
+
+I built CADvisor to explore how material choice affects a part’s weight and cost. The Python prototype reads an STL file, calculates volume, surface area and bounding dimensions, then uses Materials Project data and GPT-4o to suggest materials and estimate weight and cost.
+
+[Read the CADvisor case study](https://github.com/QishtaRamsey/QishtaRamsey/blob/main/projects/design/README.md#cadvisor) · Independent prototype · Development paused · Proprietary source
+
+## More projects
 
 | Project | Focus | Status |
 | --- | --- | --- |
 | [WeatherWise Travel Dashboard](https://github.com/QishtaRamsey/weatherwise-ai-intern-assessment) | Full-stack weather and air-quality dashboard using Next.js, FastAPI, SQLite and external APIs | Completed assessment; public code |
 | [Personal SIEM & Network Forensics](https://github.com/QishtaRamsey/QishtaRamsey/tree/main/projects/siem) | Docker-based security monitoring and packet-capture investigation with Graylog, OpenSearch, Zeek and Wireshark | Academic investigation and Python example |
 | [STM32 Embedded Control Systems](https://github.com/QishtaRamsey/QishtaRamsey/tree/main/projects/stm32) | SPI joystick interfacing, PWM LED control and motor-speed measurement in C | Academic labs and C example |
-| [CADvisor](https://github.com/QishtaRamsey/QishtaRamsey/tree/main/projects/design#cadvisor) | Python prototype for STL geometry analysis, AI-assisted materials recommendations and semantic retrieval | Prototype; development on hold; proprietary code withheld |
 | [OT Network Security & Automation](https://github.com/QishtaRamsey/QishtaRamsey/tree/main/projects/networks) | Cisco routing, industrial network segmentation, firewall controls and ABB PLC/HMI integration | Academic labs |
 | [EchoSafe](https://github.com/QishtaRamsey/QishtaRamsey/tree/main/projects/design#echosafe) | Raspberry Pi assistive wearable with obstacle and sound awareness feedback | Team prototype; Presentation Excellence Award |
 | [ArcGuard](https://github.com/QishtaRamsey/QishtaRamsey/tree/main/projects/design#arcguard) | LiDAR-based industrial electrical safety awareness concept | Senior design team project; in development |
